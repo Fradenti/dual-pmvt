@@ -1,0 +1,21 @@
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+ & & & \multicolumn{3}{c}{Gaussian-Gamma EP} & \multicolumn{3}{c}{Structured Gaussian EP} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+ & $m$ & Runs & Conv.\ (\%) & Med. & Max. & Conv.\ (\%) & Med. & Max. \\
+\midrule
+Type A & $2$ & $84$ & $100$ & $3.5$ & $5$ & $100$ & $3$ & $4$ \\
+ & $4$ & $84$ & $100$ & $4$ & $8$ & $100$ & $4$ & $5$ \\
+\addlinespace
+Type B & $2$ & $28$ & $100$ & $3$ & $4$ & $100$ & $3$ & $3$ \\
+ & $4$ & $28$ & $100$ & $4$ & $6$ & $100$ & $3$ & $4$ \\
+\addlinespace
+Type C & $2$ & $28$ & $100$ & $3$ & $4$ & $100$ & $3$ & $3$ \\
+ & $4$ & $28$ & $100$ & $4$ & $5$ & $100$ & $4$ & $4$ \\
+\bottomrule
+\end{tabular}
+\caption{Convergence of the EP algorithms, by type of matrix and dimension: number of runs (the same for the two methods), percentage of runs that satisfied the convergence criteria (Conv.), and median (Med.) and maximum (Max.) number of sweeps.}
+\label{tab:convergence_summary}
+\end{table}

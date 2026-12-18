@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Gaussian-Gamma EP} & \multicolumn{3}{c}{Structured Gaussian EP} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & Type A & Type B & Type C & Type A & Type B & Type C \\
+\midrule
+$\epsilon^{*}=0.01$ & $5.6\cdot10^{-9}$ & $4.0\cdot10^{-9}$ & $1.5\cdot10^{-10}$ & $3.7\cdot10^{-7}$ & $4.3\cdot10^{-10}$ & $4.5\cdot10^{-11}$ \\
+$\epsilon^{*}=0.25$ & $5.3\cdot10^{-9}$ & $3.8\cdot10^{-9}$ & $1.9\cdot10^{-10}$ & $3.7\cdot10^{-7}$ & $1.0\cdot10^{-11}$ & $4.4\cdot10^{-11}$ \\
+$\epsilon^{*}=0.75$ & $6.4\cdot10^{-9}$ & $1.0\cdot10^{-9}$ & $2.5\cdot10^{-10}$ & $5.6\cdot10^{-12}$ & $8.3\cdot10^{-12}$ & $2.2\cdot10^{-11}$ \\
+$\epsilon^{*}=0.99$ & $2.6\cdot10^{-9}$ & $2.4\cdot10^{-9}$ & $2.9\cdot10^{-10}$ & $8.1\cdot10^{-12}$ & $2.9\cdot10^{-11}$ & $4.5\cdot10^{-11}$ \\
+\bottomrule
+\end{tabular}
+\caption{Study with varying $\epsilon^{*}$: largest absolute discrepancy between the EP results at each value of $\epsilon^{*}$ and at $\epsilon^{*}=0.5$, measured by the difference of the log probabilities. For each type of matrix and each method, the maximum over the matrices of the type, the degrees of freedom and the replicates is computed at each threshold, and the table reports the maximum of these over the thresholds.}
+\label{tab:eps_discrepancy}
+\end{table}

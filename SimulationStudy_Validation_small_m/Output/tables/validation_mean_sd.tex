@@ -1,0 +1,29 @@
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ &  & \multicolumn{4}{c}{Constant thresholds} & \multicolumn{4}{c}{Random thresholds} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+ &  & \multicolumn{2}{c}{Gaussian-Gamma EP} & \multicolumn{2}{c}{Structured EP} & \multicolumn{2}{c}{Gaussian-Gamma EP} & \multicolumn{2}{c}{Structured EP} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Type & $m$ & Mean & SD & Mean & SD & Mean & SD & Mean & SD \\
+\midrule
+A, $\rho=0.25$ & $2$ & $-0.49$ & $0.63$ & $-0.05$ & $0.11$ & $-0.08$ & $0.08$ & $-0.03$ & $0.02$ \\
+ & $4$ & $-1.54$ & $1.70$ & $-0.14$ & $0.21$ & $-0.05$ & $0.03$ & $-0.09$ & $0.06$ \\
+\addlinespace
+A, $\rho=0.50$ & $2$ & $-1.16$ & $1.36$ & $-0.20$ & $0.15$ & $-0.30$ & $0.14$ & $-0.21$ & $0.03$ \\
+ & $4$ & $-3.07$ & $3.10$ & $-0.58$ & $0.31$ & $-0.44$ & $0.12$ & $-0.50$ & $0.07$ \\
+\addlinespace
+A, $\rho=0.75$ & $2$ & $-2.58$ & $2.47$ & $-0.87$ & $0.23$ & $-1.13$ & $0.15$ & $-1.00$ & $0.07$ \\
+ & $4$ & $-5.83$ & $4.83$ & $-2.12$ & $0.48$ & $-1.84$ & $0.52$ & $-1.89$ & $0.48$ \\
+\addlinespace
+B & $2$ & $-0.33$ & $0.43$ & $-0.04$ & $0.11$ & $-0.05$ & $0.05$ & $-0.02$ & $0.02$ \\
+ & $4$ & $1.48$ & $1.44$ & $-0.01$ & $0.24$ & $0.25$ & $0.13$ & $0.10$ & $0.08$ \\
+\addlinespace
+C & $2$ & $-0.72$ & $0.90$ & $-0.09$ & $0.12$ & $-0.14$ & $0.10$ & $-0.07$ & $0.02$ \\
+ & $4$ & $-0.27$ & $0.39$ & $-0.10$ & $0.24$ & $-0.02$ & $0.11$ & $0.06$ & $0.06$ \\
+\bottomrule
+\end{tabular}
+\caption{Validation in small dimension: mean and standard deviation of the relative error on the probability scale, $100\,(\hat p-p_0)/p_0$, of the two EP approximations with respect to the reference value, by type of matrix and dimension, for constant and random thresholds. Negative values correspond to underestimation. Each cell pools the thresholds, the degrees of freedom and, for types~B and~C, the five matrices of the scenario.}
+\label{tab:validation_mean_sd}
+\end{table}

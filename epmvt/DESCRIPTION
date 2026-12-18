@@ -1,0 +1,21 @@
+Package: epmvt
+Type: Package
+Title: Expectation Propagation for Multivariate Student-t Probabilities
+Version: 0.4.3
+Authors@R: c(person("F.", "Denti", role = c("aut", "cre"), email = "francescodenti.personal@gmail.com"),
+             person("A.", "Fasano", role = "aut"),
+             person("F.", "Pozza", role = "aut"))
+Description: Deterministic approximation of multivariate Student-t lower-orthant
+    probabilities via expectation propagation on a dual hierarchical probit
+    representation. Two approximations are provided: Gaussian-Gamma EP, which
+    keeps the scale-mixture structure, and structured Gaussian EP, which uses a
+    full Gaussian approximation over the coefficients and the square-root scale.
+    Core routines are implemented in C++ with 'RcppArmadillo'.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: Rcpp (>= 1.0.0)
+LinkingTo: Rcpp, RcppArmadillo
+Suggests: testthat (>= 3.0.0), mvtnorm
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2

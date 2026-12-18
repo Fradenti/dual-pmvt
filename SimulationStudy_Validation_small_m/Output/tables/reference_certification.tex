@@ -1,0 +1,20 @@
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Check & $m$ & Cases & Max.\ abs.\ difference & Max.\ rel.\ difference \\
+\midrule
+finer rule (56 x 96 nodes) & 2 & 60 & $6.0\cdot10^{-15}$ & $9.0\cdot10^{-15}$ \\
+finer rule (56 x 96 nodes) & 4 & 60 & $8.8\cdot10^{-15}$ & $1.6\cdot10^{-14}$ \\
+closed form at the origin, 1/4 + asin(r)/(2 pi) & 2 & 10 & $4.5\cdot10^{-15}$ & $1.2\cdot10^{-14}$ \\
+closed form at the origin, exchangeable rho = 1/2: 1/(m+1) & 2 & 2 & $3.9\cdot10^{-15}$ & $1.2\cdot10^{-14}$ \\
+closed form at the origin, exchangeable rho = 1/2: 1/(m+1) & 4 & 2 & $2.8\cdot10^{-15}$ & $1.4\cdot10^{-14}$ \\
+independent integration (type A) & 2 & 30 & $8.8\cdot10^{-15}$ & $1.3\cdot10^{-14}$ \\
+independent integration (type A) & 4 & 30 & $6.9\cdot10^{-15}$ & $1.6\cdot10^{-14}$ \\
+mvtnorm::pmvt (Genz-Bretz, randomized) & 2 & 30 & $8.4\cdot10^{-15}$ & -- \\
+mvtnorm::pmvt (Genz-Bretz, randomized) & 4 & 30 & $6.5\cdot10^{-7}$ & -- \\
+\bottomrule
+\end{tabular}
+\caption{Accuracy of the reference values of the Student-$t$ probabilities ($m=2$ and $m=4$): largest discrepancy, in absolute and relative terms, between the reference computed by Gauss-Legendre quadrature and each independent evaluation.}
+\label{tab:reference_certification}
+\end{table}
