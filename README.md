@@ -8,8 +8,8 @@
 Code to reproduce the numerical experiments of the paper
 
 > **Expectation Propagation for Multivariate Student-$t$ Probabilities via Dual Hierarchical Probit Representation**,  
-[Denti, F.](https://fradenti.github.io/), [Fasano, A.](https://sites.google.com/view/augustofasano/home), and [Pozza, F.](https://francesco16p.github.io/)   
-[ArXiv link](...).
+[Fasano, A.](https://sites.google.com/view/augustofasano/home), [Denti, F.](https://fradenti.github.io/), and [Pozza, F.](https://francesco16p.github.io/)   
+[ArXiv link].
 
 and the R package **`epmvt`**, which implements the two Expectation Propagation (EP) approximations of the paper for the lower-orthant probability of a multivariate Student-$t$ distribution,
 

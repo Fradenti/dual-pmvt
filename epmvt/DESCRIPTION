@@ -2,8 +2,8 @@ Package: epmvt
 Type: Package
 Title: Expectation Propagation for Multivariate Student-t Probabilities
 Version: 0.4.3
-Authors@R: c(person("F.", "Denti", role = c("aut", "cre"), email = "francescodenti.personal@gmail.com"),
-             person("A.", "Fasano", role = "aut"),
+Authors@R: c(person("A.", "Fasano", role = "aut"),
+             person("F.", "Denti", role = c("aut", "cre"), email = "francescodenti.personal@gmail.com"),
              person("F.", "Pozza", role = "aut"))
 Description: Deterministic approximation of multivariate Student-t lower-orthant
     probabilities via expectation propagation on a dual hierarchical probit
